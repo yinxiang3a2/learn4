@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/player_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@android:color/black"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:use_controller="true"  app:shutter_background_color="@android:color/black"  /> <LinearLayout
+    android:id="@+id/bottom_info_container"
+    android:orientation="vertical"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="80dp"
+    android:layout_marginBottom="90dp"  android:padding="8dp"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintStart_toStartOf="parent">
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/iv_avatar"
+            android:layout_width="48dp"  android:layout_height="48dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_launcher_round"
+            android:contentDescription="@string/avatar"
+            android:background="@drawable/circle_bg"
+            android:padding="3dp"/> <TextView
+        android:id="@+id/tv_author"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="Author"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"  android:textStyle="bold"
+        android:shadowColor="#80000000"  android:shadowRadius="2"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="这是一个视频标题示例"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="normal"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:shadowColor="#80000000"
+        android:shadowRadius="2"/>
+</LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/side_actions_container"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="0dp"
+        android:layout_marginBottom="120dp"  android:gravity="center"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+
+        <ImageView
+            android:id="@+id/iv_like"
+            android:layout_width="44dp" android:layout_height="44dp"
+            android:src="@android:drawable/ic_menu_today"  android:contentDescription="@string/like_button"
+            android:padding="8dp"/> <TextView
+        android:id="@+id/tv_like_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="2dp"
+        android:textSize="12sp"
+        android:shadowColor="#80000000"
+        android:shadowRadius="1"/>
+
+        <ImageView
+            android:id="@+id/iv_comment"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="20dp" android:src="@android:drawable/ic_menu_send"  android:contentDescription="@string/comment_button"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/tv_comment_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="2dp"
+            android:textSize="12sp"
+            android:shadowColor="#80000000"
+            android:shadowRadius="1"/>
+
+        <ImageView
+            android:id="@+id/iv_collect"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="20dp"
+            android:src="@android:drawable/ic_menu_myplaces"  android:contentDescription="@string/collect_button"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/tv_collect_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="2dp"
+            android:textSize="12sp"
+            android:shadowColor="#80000000"
+            android:shadowRadius="1"/>
+
+        <ImageView
+            android:id="@+id/iv_share"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="20dp"
+            android:src="@android:drawable/ic_menu_share"  android:contentDescription="@string/share_button"
+            android:padding="8dp"/>
+        <TextView
+            android:id="@+id/tv_share_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="2dp"
+            android:textSize="12sp"
+            android:shadowColor="#80000000"
+            android:shadowRadius="1"/>
+        <ImageView
+            android:id="@+id/ic_fullscreen"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_margin="16dp"
+            android:src="@drawable/ic_fullscreen"
+            android:contentDescription="@string/fullscreen_button"
+            android:padding="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
